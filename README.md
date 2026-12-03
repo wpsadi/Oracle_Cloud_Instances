@@ -9,7 +9,7 @@ Grab Oracle Cloud **Always Free** capacity (A1 ARM / E2 Micro) by retrying launc
 ## Run
 
 ```bash
-docker run -p 3000:3000 -e APP_PASSWORD=change-me ghcr.io/sarakmacbook/oracle_cloud_instances:latest
+docker run -p 3000:3000 -e APP_PASSWORD=change-me ghcr.io/wpsadi/oracle_cloud_instances:latest
 ```
 
 Open http://localhost:3000 (Basic Auth: any username, password = `APP_PASSWORD`).
